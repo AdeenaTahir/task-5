@@ -69,7 +69,6 @@ header {
     background-color: grey !important;
 }
 
-/* Main Content Section */
 .rm {
     padding: 20px;
 }
@@ -297,6 +296,11 @@ header {
     bottom: 16px;
 }
 
+/* Bottom Section Styles */
+.bottom-section {
+    padding: 20px;
+}
+
 .practice-heading {
     font-size: clamp(20px, 3.5vw, 24px);
     font-weight: 800;
@@ -440,6 +444,55 @@ header {
     display: none;
 }
 
+/* Tablet Responsive (768px to 1023px) */
+@media (min-width: 768px) and (max-width: 1023px) {
+    /* Bottom section specific tablet layout */
+    .bottom-section .row {
+        display: flex;
+        flex-wrap: wrap;
+    }
+    
+    /* Practice Areas - First on tablet */
+    .bottom-section .col-lg-3:first-child {
+        order: 1;
+        flex: 0 0 100%;
+        max-width: 100%;
+        margin-bottom: 30px;
+    }
+    
+    /* Client Testimonials sidebar - Second on tablet */
+    .bottom-section .col-lg-3:last-child {
+        order: 2;
+        flex: 0 0 100%;
+        max-width: 100%;
+        margin-bottom: 30px;
+    }
+    
+    /* Main content - Last on tablet */
+    .bottom-section .col-lg-6 {
+        order: 3;
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+    
+    /* Adjust spacing for tablet */
+    .practice-heading,
+    .page-title {
+        margin-top: 20px;
+    }
+    
+    .left-container input {
+        width: 100%;
+        margin-top: 5px;
+    }
+    
+    .left-container label {
+        display: block;
+        margin-bottom: 5px;
+    }
+}
+
+/* Desktop Responsive (1024px and above) */
 @media (min-width: 1024px) {
     .rm .row {
         align-items: stretch;
@@ -451,15 +504,14 @@ header {
     }
     
     .main-content img {
-        width: 100%;
+        width: 50%;
         height: 100%;
-        flex: 1 1 50%;
+        flex: 50%;
     }
     
     .bts {
-        flex: 1 1 50%;
+        flex: 50%;
     }
-
 
     .thv .vertical-line {
         display: block;
@@ -470,6 +522,19 @@ header {
 
     .navbar a {
         padding: 12px 20px !important;
+    }
+    
+    /* Reset order for desktop */
+    .bottom-section .col-lg-3:first-child {
+        order: 1;
+    }
+    
+    .bottom-section .col-lg-6 {
+        order: 2;
+    }
+    
+    .bottom-section .col-lg-3:last-child {
+        order: 3;
     }
 }
 
@@ -483,16 +548,21 @@ header {
     }
 
     .thv {
+        padding: 30px 50px;
+    }
+    
+    .bottom-section {
         padding: 20px 40px;
     }
 }
 
+/* Mobile styles */
 @media (max-width: 767px) {
     .left-container input {
         width: 100%;
         margin-top: 5px;
     }
-
+    
     .left-container label {
         display: block;
         margin-bottom: 5px;

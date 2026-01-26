@@ -144,10 +144,20 @@ header {
     margin-bottom: 10px;
 }
 
+
+.right-container {
+    display: flex;
+    align-items: flex-end; 
+    justify-content: center;
+    height: 100%;  
+    padding-bottom: 10px;  
+}
+
 .right-container img {
-    max-width: 180px;
+    max-width: 180px;  
     height: 60px;
     transform: rotate(15deg);
+    margin-top: 30px; 
 }
 
 .jungkook {
@@ -173,7 +183,7 @@ header {
 }
 
 .right-suga button {
-    padding: 12px 20px;
+    padding: 12px 8px;
     background-color: rgb(155, 7, 7);
     color: white;
     font-size: clamp(14px, 2.5vw, 20px);
@@ -261,7 +271,10 @@ header {
     margin: 10px 0;
 }
 
-.right-container4 img,
+.right-container4 img{
+    max-width: 100px;
+    height: auto;
+}
 .rightbottom-container4 img {
     max-width: 120px;
     height: auto;
@@ -497,4 +510,19 @@ header {
         display: block;
         margin-bottom: 5px;
     }
+    
+.right-container {
+    display: flex;
+    align-items: flex-end; 
+    justify-content: center;
+    height: 100%;  
+    padding-bottom: 10px;  
+}
+
+.right-container img {
+    max-width: 180px;  /* 180px se 150px */
+    height: auto;
+    transform: rotate(15deg);
+    margin-bottom: 4px;  /* Ye add karen */
+}
 }
